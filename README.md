@@ -1,4 +1,4 @@
-# <img src="https://i.servimg.com/u/f34/20/32/08/60/apploc12.png" width="32" height="32"> AppLocker Pro 1.0.0
+# <img src="https://i.servimg.com/u/f34/20/32/08/60/apploc12.png" width="32" height="32"> AppLocker Pro 1.0.1
 
 > ## 🔒 Bloqueo, Protección y Control Temporal para Windows 10 & 11
 >
@@ -18,12 +18,11 @@
 ---
 ## 🆕 Novedades en v1.0.1
 - **Corregido:** Se solucionó un fallo en el actualizador automático.
-- Historial completo en [CHANGELOG.md](./CHANGELOG.md) o en [Releases](https://github.com/escudodigitalsv/applockerpro/releases).
 ---
 
 # ✨ Funciones incluidas en esta versión
 
-AppLocker Pro 1.0.0 es la primera versión oficial del proyecto e incorpora un sistema completo de protección y control de aplicaciones para Windows.
+AppLocker Pro incorpora un sistema completo de protección y control de aplicaciones para Windows.
 
 ### ⏳ Desbloqueo Temporal
 
@@ -145,7 +144,7 @@ Cuando una aplicación bloqueada intenta iniciarse desde otro proceso, AppLocker
 <td><b>Acción</b></td>
 
 <td align="center">
-<a href="https://github.com/escudodigitalsv/applockerpro/releases/download/v1.0.0/AppLockerPro.exe">
+<a href="https://github.com/escudodigitalsv/applockerpro/releases/download/v1.0.1/AppLockerPro.exe">
 <img src="https://img.shields.io/badge/PROBAR_GRATIS-blue?style=for-the-badge&logo=windows11&logoColor=white">
 </a>
 </td>
@@ -349,7 +348,7 @@ Si encuentras un error o comportamiento inesperado, puedes enviarnos un correo a
 
 <div align="center">
 
-## ❤️ AppLocker Pro v1.0.0 © 2026
+## ❤️ AppLocker Pro v1.0.1 © 2026
 
 Primera versión oficial.
 
