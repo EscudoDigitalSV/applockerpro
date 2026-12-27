@@ -1,4 +1,4 @@
-# <img src="https://i.servimg.com/u/f34/20/32/08/60/apploc12.png" width="32" height="32"> AppLocker Pro 1.0.1
+# <img src="https://i.servimg.com/u/f34/20/32/08/60/apploc12.png" width="32" height="32"> AppLocker Pro 1.0.0
 
 > ## 🔒 Bloqueo, Protección y Control Temporal para Windows 10 & 11
 >
@@ -15,9 +15,6 @@
   <img src="https://i.servimg.com/u/f34/20/32/08/60/aplpro12.jpg" alt="AppLocker Pro Interface" width="600">
 </div>
 
----
-## 🆕 Novedades en v1.0.1
-- **Corregido:** Se solucionó un fallo en el actualizador automático.
 ---
 
 # ✨ Funciones incluidas en esta versión
@@ -348,7 +345,7 @@ Si encuentras un error o comportamiento inesperado, puedes enviarnos un correo a
 
 <div align="center">
 
-## ❤️ AppLocker Pro v1.0.1 © 2026
+## ❤️ AppLocker Pro v1.0.0 © 2026
 
 Primera versión oficial.
 
