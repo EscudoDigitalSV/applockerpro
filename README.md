@@ -141,7 +141,7 @@ Cuando una aplicación bloqueada intenta iniciarse desde otro proceso, AppLocker
 <td><b>Acción</b></td>
 
 <td align="center">
-<a href="https://github.com/escudodigitalsv/applockerpro/releases/download/v1.0.1/AppLockerPro.exe">
+<a href="https://github.com/escudodigitalsv/applockerpro/releases/download/v1.0.0/AppLockerPro.exe">
 <img src="https://img.shields.io/badge/PROBAR_GRATIS-blue?style=for-the-badge&logo=windows11&logoColor=white">
 </a>
 </td>
