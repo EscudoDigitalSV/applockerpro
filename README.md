@@ -16,6 +16,10 @@
 </div>
 
 ---
+## 🆕 Novedades en v1.0.1
+- **Corregido:** Se solucionó un fallo en el actualizador automático.
+- Historial completo en [CHANGELOG.md](./CHANGELOG.md) o en [Releases](https://github.com/escudodigitalsv/applockerpro/releases).
+---
 
 # ✨ Funciones incluidas en esta versión
 
